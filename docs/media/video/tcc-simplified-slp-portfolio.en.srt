@@ -1,0 +1,66 @@
+1
+00:00:00,400 --> 00:00:04,342
+A small marble shop in Poté, Brazil, had no
+defined layout.
+
+2
+00:00:04,382 --> 00:00:11,742
+Six people, 205 square meters, slabs stored
+outdoors, tools mixed up at crowded benches.
+
+3
+00:00:12,442 --> 00:00:18,809
+Our undergraduate thesis applied Simplified
+Systematic Layout Planning to production
+
+4
+00:00:18,809 --> 00:00:21,462
+records from July to December 2021.
+
+5
+00:00:22,162 --> 00:00:28,248
+A From-To chart counted items moved between
+steps; percentiles turned those flows into
+
+6
+00:00:28,248 --> 00:00:29,522
+closeness ratings.
+
+7
+00:00:29,825 --> 00:00:36,221
+Sizing, marble saw and bench saw carried the
+heaviest flow, 283 items per move.
+
+8
+00:00:36,361 --> 00:00:39,541
+The office and break room had to stay clear of
+dust and noise.
+
+9
+00:00:40,241 --> 00:00:44,923
+We drew three block layouts, scored them on
+five weighted factors, and measured four
+
+10
+00:00:44,923 --> 00:00:45,592
+travel legs.
+
+11
+00:00:46,293 --> 00:00:53,223
+Layout C scored 139 points, against 116 for B
+and 106 for A.
+
+12
+00:00:53,363 --> 00:00:58,250
+Its measured route was also the shortest,
+25.47 meters.
+
+13
+00:00:58,391 --> 00:01:02,465
+The study proposed Layout C; it reports no
+implementation.
+
+14
+00:01:03,164 --> 00:01:09,630
+Published in Revista FT in 2023, the method
+later grew into FlowForge SLP.

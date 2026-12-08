@@ -1,0 +1,8 @@
+rating,closeness_pt,closeness_en,published_count
+A,Absolutamente necessário,Absolutely necessary,3
+E,Especialmente importante,Especially important,2
+I,Importante,Important,1
+O,Proximidade normal,Ordinary closeness,6
+U,Sem importância,Unimportant,39
+X,Não desejável,Undesirable,4
+total,N x (N-1) / 2,,55

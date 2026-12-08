@@ -1,0 +1,5 @@
+k,published_value,rating_band
+0.2,136.00,O from P0.2 to P0.4; U below P0.2
+0.4,138.20,I from P0.4 to P0.6
+0.6,189.40,E from P0.6 to P0.8
+0.8,281.20,A from P0.8 to P1

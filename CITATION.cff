@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the published article (preferred-citation)."
+title: "Simplified SLP applied to a marble shop in Poté, Minas Gerais: case study repository"
+type: software
+authors:
+  - family-names: Moreira
+    given-names: Stephany Alves
+repository-code: "https://github.com/stephanyalves-eng/tcc-simplified-slp"
+license: MIT
+keywords:
+  - facility layout
+  - systematic layout planning
+  - simplified SLP
+  - process mapping
+  - industrial engineering
+preferred-citation:
+  type: article
+  title: "O método SLP simplificado aplicado a proposição de melhorias no arranjo físico de uma marmoraria localizada em Poté-MG"
+  authors:
+    - family-names: Rodrigues
+      given-names: Alany Teixeira
+    - family-names: Moreira
+      given-names: Stephany Alves
+  journal: "Revista FT"
+  volume: 27
+  issue: 119
+  start: 90
+  year: 2023
+  month: 2
+  issn: "1678-0817"
+  doi: "10.5281/zenodo.7682790"
+  url: "https://revistaft.com.br/o-metodo-slp-simplificado-aplicado-a-proposicao-de-melhorias-no-arranjo-fisico-de-uma-marmoraria-localizada-em-pote-mg/"
+  license: CC-BY-4.0
+  languages:
+    - por

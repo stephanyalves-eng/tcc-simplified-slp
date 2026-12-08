@@ -1,0 +1,7 @@
+factor_no,factor_pt,factor_en,weight,rating_A,score_A,rating_B,score_B,rating_C,score_C
+1,Agilidade nos fluxos de materiais,Speed of material flows,10,I,20,E,30,A,40
+2,Facilidade de organização e higienização,Ease of organization and cleaning,9,O,9,O,9,E,27
+3,Redução de riscos e conforto,Risk reduction and comfort,9,A,36,A,36,A,36
+4,Facilidade de supervisão,Ease of supervision,5,A,20,A,20,E,15
+5,Armazenamento seguro de produto acabado,Safe storage of finished goods,7,E,21,E,21,E,21
+total,Totais,Totals,,,106,,116,,139

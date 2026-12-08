@@ -1,0 +1,86 @@
+{
+  "title": "Simplified SLP: Marble Shop Layout | Signal & Structure",
+  "voice_note": "Each scene is one narration take (narration/scene_<id>.mp3 with character timings); each cue is one subtitle. 'caption' overrides the subtitle text. 'hold' adds seconds at the end of a scene.",
+  "scenes": [
+    {
+      "id": "problem",
+      "cues": [
+        {
+          "id": "01",
+          "text": "A small marble shop in Poté, Brazil, had no defined layout."
+        },
+        {
+          "id": "02",
+          "text": "Six people, two hundred five square meters, slabs stored outdoors, tools mixed up at crowded benches.",
+          "caption": "Six people, 205 square meters, slabs stored outdoors, tools mixed up at crowded benches."
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "cues": [
+        {
+          "id": "03",
+          "text": "Our undergraduate thesis applied Simplified Systematic Layout Planning to production records from July to December twenty twenty-one.",
+          "caption": "Our undergraduate thesis applied Simplified Systematic Layout Planning to production records from July to December 2021."
+        }
+      ]
+    },
+    {
+      "id": "relate",
+      "cues": [
+        {
+          "id": "04",
+          "text": "A From-To chart counted items moved between steps; percentiles turned those flows into closeness ratings."
+        },
+        {
+          "id": "05",
+          "text": "Sizing, marble saw and bench saw carried the heaviest flow, two hundred eighty-three items per move.",
+          "caption": "Sizing, marble saw and bench saw carried the heaviest flow, 283 items per move."
+        },
+        {
+          "id": "06",
+          "text": "The office and break room had to stay clear of dust and noise."
+        }
+      ]
+    },
+    {
+      "id": "alternatives",
+      "cues": [
+        {
+          "id": "07",
+          "text": "We drew three block layouts, scored them on five weighted factors, and measured four travel legs."
+        }
+      ]
+    },
+    {
+      "id": "findings",
+      "cues": [
+        {
+          "id": "08",
+          "text": "Layout C scored one hundred thirty-nine points, against one sixteen for B and one oh six for A.",
+          "caption": "Layout C scored 139 points, against 116 for B and 106 for A."
+        },
+        {
+          "id": "09",
+          "text": "Its measured route was also the shortest, twenty-five point four seven meters.",
+          "caption": "Its measured route was also the shortest, 25.47 meters."
+        },
+        {
+          "id": "10",
+          "text": "The study proposed Layout C; it reports no implementation."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "cues": [
+        {
+          "id": "11",
+          "text": "Published in Revista FT in twenty twenty-three, the method later grew into FlowForge SLP.",
+          "caption": "Published in Revista FT in 2023, the method later grew into FlowForge SLP."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+id,water_and_drains,steam,compressed_air,special_ventilation,special_power,natural_light
+1,,-,-,-,,I
+2,,-,-,-,A,I
+3,A,-,-,-,A,I
+4,,-,-,-,A,I
+5,,-,-,-,-,I
+6,,-,-,-,A,I
+7,E,-,-,-,A,I
+8,,-,-,-,-,-
+9,E,-,-,-,-,I
+10,I,-,-,A,-,I
+11,I,-,-,-,-,-
+12,I,-,-,-,-,-

@@ -1,0 +1,13 @@
+id,activity_en,activity_pt,area_m2,source
+1,Sizing (marking out),Dimensionamento,7,Table 4
+2,Marble saw (hand-held),Serra mármore,7,Table 4
+3,Bench saw,Serra de bancada,7,Table 4
+4,Detailed cutting,Corte detalhado,5,Table 4
+5,Gluing,Colagem,5,Table 4
+6,Finishing,Acabamento,5,Table 4
+7,Polishing,Polimento,5,Table 4
+8,Storage,Armazenamento,12,Table 4
+9,Office,Escritório,20,Table 4
+10,Break room,Copa,6,Table 4
+11,Staff restroom,Banheiro,3.5,Table 4
+12,Customer restroom,Banheiro cliente,2.8,Table 4

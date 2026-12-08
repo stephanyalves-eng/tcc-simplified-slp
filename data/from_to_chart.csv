@@ -1,0 +1,9 @@
+from,to_dim,to_serra_marmore,to_serra_bancada,to_corte_detalhado,to_col,to_ac,to_pol,to_arm
+Dim.,-,283,0,0,0,0,0,0
+Serra mármore,-,-,283,0,0,0,0,0
+Serra de bancada,-,-,-,136,0,147,0,0
+Corte detalhado,-,-,-,-,136,0,0,0
+Col.,-,-,-,-,0,200,0,0
+Ac.,-,-,-,-,64,0,136,0
+Pol.,-,-,-,-,-,-,-,280
+Arm.,-,-,-,-,-,-,-,-

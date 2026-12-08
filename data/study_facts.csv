@@ -1,0 +1,22 @@
+fact,value,unit,source
+employees_total,6,people,Section 4.3
+employees_production,5,people,Section 4.3
+employees_office,1,people,Section 4.3
+years_in_operation,more than 5,years,Section 4.3
+total_area,205,m2,Section 4.3
+production_area,96,m2,Section 4.3
+simplified_slp_limit_production_area,500,m2,Section 3.17 (Muther and Wheeler 2012)
+simplified_slp_limit_offices,300,m2,Section 3.17 (Muther and Wheeler 2012)
+production_records_start,2021-07-06,date,Section 5.1
+production_records_end,2021-12-22,date,Section 5.1
+site_visit_start,2022-01-27,date,Section 4.2
+bench_saws,1,units,Section 4.4
+work_benches,3,units,Section 4.4 (finishing; gluing; polishing)
+products_in_study,6,product types,Table 1
+activities_in_relationship_chart,11,activities,Figure 20
+activity_pairs,55,pairs,Quadro 5
+layout_alternatives,3,layouts,Section 5.4 (Figures 24 to 26)
+selected_layout,C,,Section 5.5 and abstract
+selected_layout_score,139,points,Quadro 7
+selected_layout_distance,25.47,m,Table 6
+implementation_status,proposed (not implemented in the study),,Section 6
