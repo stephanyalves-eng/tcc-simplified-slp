@@ -2,8 +2,8 @@
 
 The MIT license in `LICENSE` covers the code (`scripts/` and `docs/media/video/source/*.py`).
 
-Everything else in this repository (documentation, the tables in `data/`, the figures in
-`docs/figures/` and the video and its subtitles in `docs/media/video/`) is licensed under the
+Source-derived documentation, the tables in `data/`, the redrawn figures derived from the published
+article and the article-derived portions of the video and its subtitles are licensed under the
 **Creative Commons Attribution 4.0 International License (CC BY 4.0)**:
 https://creativecommons.org/licenses/by/4.0/
 
@@ -22,3 +22,12 @@ one stated on the Zenodo record linked from the article's DOI.
 
 The SA monogram in `docs/media/video/source/assets/` is a personal brand mark and is not covered by
 either license.
+
+Project-created original images, videos and audio files are protected by copyright and may not be
+reproduced, republished, distributed, adapted or used in other materials, products, services or
+artificial intelligence systems without prior express written authorization from Stephany Alves
+Moreira. Co-author authorization is also required for derivative study materials.
+
+Third-party materials remain subject to their respective licenses and conditions of use. Nothing in
+this media policy changes the license applicable to the source code. The complete policy is in
+`MEDIA-RIGHTS.md`.

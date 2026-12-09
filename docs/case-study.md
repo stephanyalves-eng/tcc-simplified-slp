@@ -7,6 +7,10 @@ transcribed tables are in [`data/`](../data/README.md).
 
 ## Setting
 
+The published source does not name the company. This repository does not replace that identification
+with an invented name. In the complete or authorized case study, preserve the company name exactly
+as provided and approved; do not anonymize or rename it later.
+
 | Item | As published | Source |
 |---|---|---|
 | Company | A small marble shop (*marmoraria*) in Poté, Minas Gerais, Brazil. The article does not name it. | Section 4.3 |
