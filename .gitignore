@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 docs/media/video/source/.cache/
 *.partial.mp4
+.env
+.env.*
+!.env.example

@@ -104,6 +104,26 @@ Hermsdorff. Co-advisor: Prof. Me. Everton Costa Santos. Machine-readable citatio
 Code (`scripts/`, `build_video.py`): [MIT](LICENSE). Documentation, data, figures and video:
 [CC BY 4.0](LICENSE-docs.md), adapted from the article, which is published under CC BY 4.0 on its
 Zenodo record. The article's own figures and text are not reproduced here.
+Project-created original media remains protected under [MEDIA-RIGHTS.md](MEDIA-RIGHTS.md); CC BY
+does not grant permission to reproduce or reuse those original media files.
+
+## Rights and data
+
+The source code in `scripts/` is licensed under the MIT License. Documentation, transcribed data,
+redrawn figures, subtitles and project-produced video materials are described in
+[MEDIA-RIGHTS.md](MEDIA-RIGHTS.md) and [LICENSE-docs.md](LICENSE-docs.md).
+
+The article's source work is used under CC BY 4.0. The monogram, cloned voice and all project
+images, audio recordings and videos require prior express written authorization from Stephany Alves
+Moreira for reproduction or use by third parties. Co-authors must also authorize the reproduction
+or generation of derivative materials.
+
+This project is a published academic case study, not a report of implemented results. Layout C is
+proposed; the article does not report implementation or post-change measurements.
+
+The repository preserves the company identification and study terminology used in the published
+source. The article does not name the company, and no company name is invented here. Data and
+documentation governance requirements are described in [DATA-GOVERNANCE.md](DATA-GOVERNANCE.md).
 
 ---
 

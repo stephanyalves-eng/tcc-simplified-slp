@@ -14,6 +14,11 @@ The script, with the source of every figure, is `../tcc-simplified-slp-portfolio
 | `assets/sa-monogram-1024.png` | Official SA monogram (C2), the same file as in the other portfolio videos. |
 | `.cache/` | Decoded audio, review stills and intermediate files (ignored by git). |
 
+All project-created images, video and audio require prior express written authorization from
+Stephany Alves Moreira for reproduction or use by third parties. Co-author authorization is also
+required for derivative case-study materials. The voice clone and SA monogram are project-owned
+media and must not be reused beyond the scope of written authorization.
+
 Visual inputs: the figures in `docs/figures/` (redrawn from `data/` by `scripts/make_figures.py`)
 and a title card of the article typeset in code from its citation. No image from the article is
 used.
